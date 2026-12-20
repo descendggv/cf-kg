@@ -28,7 +28,7 @@ on:
         description: "每日金币目标档位（每账号）"
         type: choice
         required: true
-        default: 1w
+        default: 10w
         options:
           - 1w
           - 10w
